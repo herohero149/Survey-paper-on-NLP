@@ -1,0 +1,48 @@
+This is BibTeX, Version 0.99d
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: multilingual_nlp_survey.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: plainnat.bst
+Reallocating 'name_of_file' (item size: 1) to 24 items.
+Database file #1: multilingual_nlp_survey.bib
+You've used 27 entries,
+            2773 wiz_defined-function locations,
+            764 strings with 12996 characters,
+and the built_in function-call counts, 20108 in all, are:
+= -- 1913
+> -- 1377
+< -- 27
++ -- 463
+- -- 435
+* -- 1672
+:= -- 2960
+add.period$ -- 126
+call.type$ -- 27
+change.case$ -- 225
+chr.to.int$ -- 26
+cite$ -- 54
+duplicate$ -- 841
+empty$ -- 1343
+format.name$ -- 466
+if$ -- 4385
+int.to.chr$ -- 2
+int.to.str$ -- 1
+missing$ -- 25
+newline$ -- 167
+num.names$ -- 108
+pop$ -- 464
+preamble$ -- 1
+purify$ -- 196
+quote$ -- 0
+skip$ -- 742
+stack$ -- 0
+substring$ -- 896
+swap$ -- 248
+text.length$ -- 22
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 297
+warning$ -- 0
+while$ -- 151
+width$ -- 0
+write$ -- 448

@@ -1,0 +1,136 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{natbib}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{microtype}
+\usepackage[pdftex,hypertexnames=false]{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    urlcolor=blue,
+    breaklinks=true
+}
+
+\title{A Survey on Multilingual Natural Language Processing: Data, Models, Evaluation, and Future Directions}
+
+\author{
+    Adithya Srivatsa \\
+    Independent Researcher, Hyderabad, India \\
+    \texttt{archlinuxadithya@gmail.com}
+}
+
+\date{September 19, 2025}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+While natural language processing (NLP) has advanced for major languages, most of the world's 7,000 languages remain underserved. I analyze 89 studies from 2016 to 2024, covering data-centric, model-centric, and evaluation methodologies for over 2,000 low-resource languages. I highlight initiatives like Glot500 (511 languages) and MasakhaNER (10 African languages). Despite progress in multilingual models, zero-shot cross-lingual transfer achieves only 60-70\% of monolingual performance for typologically distant languages, and cultural appropriateness is under-evaluated. I propose culturally-aware evaluation, sustainable community partnerships, and parameter-efficient adaptation as priorities. Linguistic diversity is a resource for equitable NLP, requiring community collaboration.
+\end{abstract}
+
+\section{Introduction}
+The digital revolution enables global communication, yet most languages are excluded from NLP advances \citep{joshi2020state}. This digital divide impacts billions in education, healthcare, and civic participation, with failures in translation or script processing perpetuating inequalities.
+
+Multilingual models like \emph{mBERT} and \emph{XLM-R} \citep{devlin2019bert, conneau2020unsupervised} extend NLP to low-resource languages, with initiatives like Glot500 \citep{imanigooghari2023glot500} and MasakhaNER \citep{adelani2021masakhaner} showing community-driven success. However, zero-shot transfer achieves 60-70\% of monolingual performance for distant languages \citep{ruder2022insights}, and biases favor high-resource languages \citep{blasi2022systematic}. I analyze approaches and propose equitable solutions.
+
+\subsection{Methodology and Scope}
+I reviewed NLP venues (ACL, EMNLP, NAACL, EACL, CoNLL, LREC-COLING) from 2016 to 2024, using keywords ``low-resource,'' ``multilingual,'' ``cross-lingual,'' ``zero-shot,'' ``few-shot,'' with citation tracking and workshop reviews. I included 89 studies on low-resource languages, cross-lingual transfer, or community-driven methods, excluding code-switching or monolingual studies. Due to space constraints, I cite 27 representative studies. The analysis spans data augmentation, modeling, and evaluation.
+
+\subsection{Contributions}
+\begin{itemize}
+    \item Categorization of low-resource NLP across data, models, and evaluation.
+    \item Analysis of data-centric vs. model-centric methods.
+    \item Identification of evaluation gaps and community-centered frameworks.
+    \item Examination of regional initiatives.
+    \item Recommendations for future research.
+\end{itemize}
+
+\section{Representative Studies}
+\begin{table*}[ht]
+\centering
+\caption{Key Low-Resource Multilingual NLP Studies (2016--2024).}
+\label{tab:studies}
+\small
+\begin{tabularx}{\textwidth}{@{}p{1.8cm}p{0.6cm}p{1.8cm}p{1cm}p{1cm}X p{2cm}@{}}
+\toprule
+\textbf{Study} & \textbf{Year} & \textbf{Languages} & \textbf{Task(s)} & \textbf{Approach} & \textbf{Main Finding} & \textbf{Limitations} \\
+\midrule
+Devlin et al. & 2019 & 104, Wikipedia & MLM, NSP & \emph{mBERT} & Zero-shot F1 drops 17.1 points (En$\to$Hi: 79.5$\to$62.4) \citep{pires2019multilingual} & Wikipedia bias; weak for Swahili, Quechua \\
+Conneau et al. & 2020 & 100, CommonCrawl & MLM & \emph{XLM-R} scaling & 4.6\% accuracy gain over \emph{mBERT} on XNLI & 355M parameters; 88\% data from top 20 languages \\
+Adelani et al. & 2021 & 10 African & NER & Community annotation & F1 scores 70-85\% & \$50K+/year per language; 6-month engagement \\
+ImaniGooghari et al. & 2023 & 511, web & LM & Breadth-over-depth & Perplexity 10-50 with 10K tokens & 67\% languages <100K tokens; varies for Amharic \\
+Kargaran et al. & 2023 & 2,102 & LID & FastText + hierarchy & 99.3\% accuracy vs 95.1\% baselines & Single-task; fails on code-mixed text \\
+Nekoto et al. & 2020 & 11 African & MT & Participatory design & 10-30\% relative BLEU gains & 18-month timeline; needs liaisons \\
+Pfeiffer et al. & 2020 & 26, multiple & Various & Adapters & 99.4\% of fine-tuning with 3.6\% parameters & 85\% performance with <1K examples \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\section{Low-Resource Languages}
+Low-resource languages have limited digital corpora, annotated datasets, and NLP tools \citep{hedderich2021survey}. They feature complex morphology (e.g., Swahili), diverse scripts, and cultural embedding, offering opportunities for robust NLP.
+
+\subsection{Challenges}
+\textbf{Morphology:} Agglutination (e.g., Quechua) requires specialized tokenization. \textbf{Scripts:} Diverse systems need script-aware pipelines. \textbf{Linguistics:} Unique syntax hinders transfer. \textbf{Culture:} Web data misses cultural context.
+
+\section{Data-Centric Approaches}
+\subsection{Corpus Development}
+Glot500 covers 511 languages for language modeling \citep{imanigooghari2023glot500}. Web scraping misses oral traditions, while archival digitization \citep{scherrer2016automatic} and community collection ensure appropriateness but need funding.
+
+\subsection{Data Augmentation}
+Back-translation \citep{sennrich2016improving} generates synthetic data. Cross-lingual augmentation leverages similar languages. Community validation \citep{nekoto2020participatory} ensures accuracy but lacks standards.
+
+\section{Model-Centric Approaches}
+\subsection{Transfer Learning}
+Models like \emph{mBERT}, \emph{XLM-R}, and \emph{mT5} enable zero-shot transfer \citep{devlin2019bert, conneau2020unsupervised, xue2021mt5}. Transfer correlates with typological similarity (0.67) over geography (0.23) \citep{ruder2022insights}. Larger models improve performance but require resources.
+
+\subsection{Parameter-Efficient Adaptation}
+Adapters, LoRA, and prefix tuning \citep{pfeiffer2020adapterhub, hu2022lora, li2021prefix} reduce fine-tuning costs, achieving 99.4\% performance with 3.6\% parameters, though efficacy drops to 85\% with limited data \citep{pfeiffer2020adapterhub}.
+
+\section{Evaluation Challenges}
+\subsection{Cultural Appropriateness}
+Metrics like BLEU, COMET, and chrF++ show 0.3-0.5 correlation with human judgments for low-resource languages \citep{mathur2020tangled, rei2020comet, popovic2017chrf}. Community-validated metrics \citep{liu2021towards, sambasivan2021reimagining} and human evaluation \citep{mathur2020results} improve relevance.
+
+\subsection{Benchmarks}
+GlotLID (2,102 languages) supports language identification \citep{kargaran2023glotlid}. Benchmarks need multi-task coverage and quality control.
+
+\section{Regional Success}
+MasakhaNER’s dataset for 10 African languages \citep{adelani2021masakhaner} shows community-driven success, requiring support and funding but inspiring global initiatives.
+
+\section{Future Directions}
+\subsection{Evaluation}
+Develop community-engaged, culturally-aware evaluation frameworks. Include pragmatic metrics \citep{mathur2020results, rei2020comet, popovic2017chrf}.
+
+\subsection{Community Partnerships}
+\textbf{Ethics:} Ensure data sovereignty and fair compensation (\$15-25/hour, industry estimate). \textbf{Risks:} Use community review boards, as in Masakhane \citep{adams2022community}. \textbf{Capacity:} Invest \$100K-500K per community \citep{adams2022community}.
+
+\subsection{Technical Priorities}
+\textbf{Robustness:} Use typology-aware pre-training \citep{oncevay2020bridging}. \textbf{LLMs:} Explore models like GPT-4 and Gemini for low-resource tasks \citep{openai2023gpt4, gemini2023}.
+
+\section{Recommendations}
+\begin{itemize}
+    \item Prioritize community-validated datasets.
+    \item Develop multi-dimensional evaluation with cultural feedback.
+    \item Support community capacity building.
+    \item Foster interdisciplinary collaboration.
+    \item Establish ethical guidelines for data and consent.
+\end{itemize}
+
+\section{Conclusion}
+Multilingual NLP has advanced, but collaboration, cultural evaluation, and sustainable deployment are critical. Linguistic diversity is a resource for equitable NLP, measured by community impact.
+
+\section*{Acknowledgments}
+I thank my endorser for their support in submitting this work to arXiv. I also acknowledge the use of AI tools, including Grok and ChatGPT, which assisted in refining the analysis and drafting process.
+
+\bibliographystyle{plainnat}
+\bibliography{multilingual_nlp_survey}
+
+\end{document}

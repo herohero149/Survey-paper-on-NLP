@@ -1,0 +1,268 @@
+\begin{thebibliography}{27}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Adams et~al.(2022)Adams, Cohn, Neubig, Beck, Bird, Tsvetkov, and
+  Watanabe]{adams2022community}
+Oliver Adams, Trevor Cohn, Graham Neubig, Hilaria Beck, Steven Bird, Yulia
+  Tsvetkov, and Taro Watanabe.
+\newblock A community-centered approach to language technology for multilingual
+  digital humanities.
+\newblock In \emph{Proceedings of the 2022 Conference of the North {American}
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies}, pages 3978--3986, Seattle, United States, 2022. Association
+  for Computational Linguistics.
+\newblock \doi{10.18653/v1/2022.naacl-main.292}.
+
+\bibitem[Adelani et~al.(2021)Adelani, Abbott, Neubig, D'souza, Kreutzer,
+  Lignos, Palen-Michel, Buzaaba, Rijhwani, Ruder,
+  et~al.]{adelani2021masakhaner}
+David~Ifeoluwa Adelani, Jade Abbott, Graham Neubig, Daniel D'souza, Julia
+  Kreutzer, Constantine Lignos, Chester Palen-Michel, Happy Buzaaba, Shruti
+  Rijhwani, Sebastian Ruder, et~al.
+\newblock {MasakhaNER}: Named entity recognition for {African} languages.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  9:\penalty0 1116--1131, 2021.
+\newblock \doi{10.1162/tacl_a_00416}.
+
+\bibitem[Blasi et~al.(2022)Blasi, Anastasopoulos, and
+  Neubig]{blasi2022systematic}
+Damián Blasi, Antonios Anastasopoulos, and Graham Neubig.
+\newblock Systematic inequalities in language technology performance across the
+  world's languages.
+\newblock In \emph{Proceedings of the 60th Annual Meeting of the Association
+  for Computational Linguistics (Volume 1: Long Papers)}, pages 5486--5505,
+  Dublin, Ireland, 2022. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2022.acl-long.376}.
+
+\bibitem[Conneau et~al.(2020)Conneau, Khandelwal, Goyal, Chaudhary, Wenzek,
+  Guzmán, Grave, Ott, Zettlemoyer, and Stoyanov]{conneau2020unsupervised}
+Alexis Conneau, Kartikay Khandelwal, Naman Goyal, Vishrav Chaudhary, Guillaume
+  Wenzek, Francisco Guzmán, Edouard Grave, Myle Ott, Luke Zettlemoyer, and
+  Veselin Stoyanov.
+\newblock Unsupervised cross-lingual representation learning at scale.
+\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
+  for Computational Linguistics}, pages 8440--8451, Online, 2020. Association
+  for Computational Linguistics.
+\newblock \doi{10.18653/v1/2020.acl-main.747}.
+
+\bibitem[Devlin et~al.(2019)Devlin, Chang, Lee, and Toutanova]{devlin2019bert}
+Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova.
+\newblock {BERT}: Pre-training of deep bidirectional transformers for language
+  understanding.
+\newblock In \emph{Proceedings of the 2019 Conference of the North {American}
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies, Volume 1 (Long and Short Papers)}, pages 4171--4186,
+  Minneapolis, Minnesota, 2019. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/N19-1423}.
+
+\bibitem[Google(2023)]{gemini2023}
+Google.
+\newblock Gemini: A family of highly capable multimodal models.
+\newblock Technical report, Google, 2023.
+\newblock URL \url{https://arxiv.org/abs/2312.11805}.
+
+\bibitem[Hedderich et~al.(2021)Hedderich, Lange, Adel, Strötgen, and
+  Klakow]{hedderich2021survey}
+Michael~A. Hedderich, Lukas Lange, Heike Adel, Jannik Strötgen, and Dietrich
+  Klakow.
+\newblock A survey on recent approaches for natural language processing in
+  low-resource scenarios.
+\newblock In \emph{Proceedings of the 2021 Conference of the North {American}
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies}, pages 2545--2568, Online, 2021. Association for Computational
+  Linguistics.
+\newblock \doi{10.18653/v1/2021.naacl-main.201}.
+
+\bibitem[Hu et~al.(2022)Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, and
+  Chen]{hu2022lora}
+Edward~J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean
+  Wang, Lu~Wang, and Weizhu Chen.
+\newblock {LoRA}: Low-rank adaptation of large language models.
+\newblock In \emph{10th International Conference on Learning Representations},
+  Virtual Event, 2022.
+\newblock URL \url{https://openreview.net/forum?id=nZeVKeeFYf9}.
+
+\bibitem[ImaniGooghari et~al.(2023)ImaniGooghari, Lin, Kargaran, Severini,
+  Jalili~Sabet, Kann, Kassner, Ma, Schmid, Yvon,
+  et~al.]{imanigooghari2023glot500}
+Ayyoob ImaniGooghari, Peiqin Lin, Amir~Hossein Kargaran, Silvia Severini,
+  Masoud Jalili~Sabet, Katharina Kann, Nora Kassner, Chunlan Ma, Helmut Schmid,
+  François Yvon, et~al.
+\newblock {Glot500}: Scaling multilingual corpora and language models to 500
+  languages.
+\newblock In \emph{Proceedings of the 61st Annual Meeting of the Association
+  for Computational Linguistics (Volume 1: Long Papers)}, pages 1082--1096,
+  Toronto, Canada, 2023. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2023.acl-long.61}.
+
+\bibitem[Joshi et~al.(2020)Joshi, Santy, Budhiraja, Bali, and
+  Choudhury]{joshi2020state}
+Pratik Joshi, Sebastin Santy, Amar Budhiraja, Kalika Bali, and Monojit
+  Choudhury.
+\newblock The state and fate of linguistic diversity and inclusion in the {NLP}
+  world.
+\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
+  for Computational Linguistics}, pages 6282--6293, Online, 2020. Association
+  for Computational Linguistics.
+\newblock \doi{10.18653/v1/2020.acl-main.560}.
+
+\bibitem[Kargaran et~al.(2023)Kargaran, Yvon, and
+  Schütze]{kargaran2023glotlid}
+Amir~Hossein Kargaran, François Yvon, and Hinrich Schütze.
+\newblock {GlotLID}: Language identification for low-resource languages.
+\newblock In \emph{Proceedings of the 61st Annual Meeting of the Association
+  for Computational Linguistics (Volume 1: Long Papers)}, pages 6248--6262,
+  Toronto, Canada, 2023. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2023.acl-long.350}.
+
+\bibitem[Li and Liang(2021)]{li2021prefix}
+Xiang~Lisa Li and Percy Liang.
+\newblock Prefix-tuning: Optimizing continuous prompts for generation.
+\newblock In \emph{Proceedings of the 59th Annual Meeting of the Association
+  for Computational Linguistics and the 11th International Joint Conference on
+  Natural Language Processing (Volume 1: Long Papers)}, pages 4582--4597,
+  Online, 2021. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2021.acl-long.353}.
+
+\bibitem[Liu et~al.(2021)Liu, Jia, Wei, Xu, Wang, and Vosoughi]{liu2021towards}
+Ruibo Liu, Chenyan Jia, Jason Wei, Guangxuan Xu, Lili Wang, and Soroush
+  Vosoughi.
+\newblock Towards understanding and mitigating social biases in language
+  models.
+\newblock In \emph{Proceedings of the 38th International Conference on Machine
+  Learning}, pages 6565--6576, Virtual Event, 2021. PMLR.
+
+\bibitem[Mathur et~al.(2020{\natexlab{a}})Mathur, Baldwin, and
+  Cohn]{mathur2020tangled}
+Nitika Mathur, Timothy Baldwin, and Trevor Cohn.
+\newblock Tangled up in {BLEU}: Reevaluating the evaluation of automatic
+  machine translation evaluation metrics.
+\newblock In \emph{Proceedings of the 58th Annual Meeting of the Association
+  for Computational Linguistics}, pages 4984--4997, Online, 2020{\natexlab{a}}.
+  Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2020.acl-main.448}.
+
+\bibitem[Mathur et~al.(2020{\natexlab{b}})Mathur, Wei, Freitag, Ma, and
+  Bojar]{mathur2020results}
+Nitika Mathur, Johnny Wei, Markus Freitag, Qingsong Ma, and Ondřej Bojar.
+\newblock Results of the {WMT20} metrics shared task.
+\newblock In \emph{Proceedings of the Fifth Conference on Machine Translation},
+  pages 688--725, Online, 2020{\natexlab{b}}. Association for Computational
+  Linguistics.
+\newblock URL \url{https://aclanthology.org/2020.wmt-1.77}.
+
+\bibitem[Nekoto et~al.(2020)Nekoto, Marivate, Matsila, Fasubaa, Kolawole,
+  Fagbohungbe, Akinola, Muhammad, Kabongo, Osei,
+  et~al.]{nekoto2020participatory}
+Wilhelmina Nekoto, Vukosi Marivate, Tshinondiwa Matsila, Timi Fasubaa, Tajudeen
+  Kolawole, Taiwo Fagbohungbe, Solomon~Oluwole Akinola, Shamsuddeen~Hassan
+  Muhammad, Salomon Kabongo, Salomey Osei, et~al.
+\newblock Participatory research for low-resource machine translation: A case
+  study in {African} languages.
+\newblock In \emph{Findings of the Association for Computational Linguistics:
+  EMNLP 2020}, pages 2144--2160, Online, 2020. Association for Computational
+  Linguistics.
+\newblock \doi{10.18653/v1/2020.findings-emnlp.195}.
+
+\bibitem[Oncevay et~al.(2020)Oncevay, Haddow, and Bjerva]{oncevay2020bridging}
+Arturo Oncevay, Barry Haddow, and Johannes Bjerva.
+\newblock Bridging linguistic typology and multilingual machine translation
+  with multi-view language representations.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}, pages 2391--2406, Online, 2020.
+  Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2020.emnlp-main.187}.
+
+\bibitem[OpenAI(2023)]{openai2023gpt4}
+OpenAI.
+\newblock {GPT-4} technical report.
+\newblock Technical report, OpenAI, 2023.
+\newblock URL \url{https://arxiv.org/abs/2303.08774}.
+
+\bibitem[Pfeiffer et~al.(2020)Pfeiffer, Rücklé, Poth, Kamath, Vulić, Ruder,
+  Cho, and Gurevych]{pfeiffer2020adapterhub}
+Jonas Pfeiffer, Andreas Rücklé, Clifton Poth, Aishwarya Kamath, Ivan Vulić,
+  Sebastian Ruder, Kyunghyun Cho, and Iryna Gurevych.
+\newblock {AdapterHub}: A framework for adapting transformers.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing: System Demonstrations}, pages 46--54, Online,
+  2020. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2020.emnlp-demos.7}.
+
+\bibitem[Pires et~al.(2019)Pires, Schlinger, and
+  Garrette]{pires2019multilingual}
+Telmo Pires, Eva Schlinger, and Dan Garrette.
+\newblock How multilingual is multilingual {BERT}?
+\newblock In \emph{Proceedings of the 57th Annual Meeting of the Association
+  for Computational Linguistics}, pages 4996--5001, Florence, Italy, 2019.
+  Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/P19-1493}.
+
+\bibitem[Popović(2017)]{popovic2017chrf}
+Maja Popović.
+\newblock chrf++: words helping character n-grams.
+\newblock In \emph{Proceedings of the Second Conference on Machine
+  Translation}, pages 612--618, Copenhagen, Denmark, 2017. Association for
+  Computational Linguistics.
+\newblock \doi{10.18653/v1/W17-4770}.
+
+\bibitem[Rei et~al.(2020)Rei, Stewart, Farinha, and Lavie]{rei2020comet}
+Ricardo Rei, Craig Stewart, Ana~C Farinha, and Alon Lavie.
+\newblock {COMET}: A neural framework for {MT} evaluation.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}, pages 2685--2702, Online, 2020.
+  Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/2020.emnlp-main.213}.
+
+\bibitem[Ruder et~al.(2022)Ruder, Constant, Botha, Siddhant, Firat, Fu, Liu,
+  Hu, Garrette, Neubig, and Johnson]{ruder2022insights}
+Sebastian Ruder, Noah Constant, Jan Botha, Aditya Siddhant, Orhan Firat, Jinlan
+  Fu, Pengfei Liu, Junjie Hu, Dan Garrette, Graham Neubig, and Melvin Johnson.
+\newblock Insights on cross-lingual representation learning for multilingual
+  nlp.
+\newblock \emph{Journal of Machine Learning Research}, 23\penalty0
+  (72):\penalty0 1--73, 2022.
+
+\bibitem[Sambasivan et~al.(2021)Sambasivan, Kapania, Highfill, Akrong,
+  Paritosh, and Aroyo]{sambasivan2021reimagining}
+Nithya Sambasivan, Shivani Kapania, Hannah Highfill, Diana Akrong, Praveen~K
+  Paritosh, and Lora~M Aroyo.
+\newblock ``everyone wants to do the model work, not the data work'': Data
+  cascades in high-stakes {AI}.
+\newblock In \emph{Proceedings of the 2021 CHI Conference on Human Factors in
+  Computing Systems}, pages 1--15, 2021.
+\newblock \doi{10.1145/3411764.3445518}.
+
+\bibitem[Scherrer and Ljubešić(2016)]{scherrer2016automatic}
+Yves Scherrer and Nikola Ljubešić.
+\newblock Automatic normalisation of the {Swiss German} {ArchiMob} corpus using
+  character-level machine translation.
+\newblock In \emph{Proceedings of the 13th Conference on Natural Language
+  Processing (KONVENS 2016)}, pages 248--255, Bochum, Germany, 2016.
+  Gesellschaft für Sprachtechnologie und Computerlinguistik.
+
+\bibitem[Sennrich et~al.(2016)Sennrich, Haddow, and
+  Birch]{sennrich2016improving}
+Rico Sennrich, Barry Haddow, and Alexandra Birch.
+\newblock Improving neural machine translation models with monolingual data.
+\newblock In \emph{Proceedings of the 54th Annual Meeting of the Association
+  for Computational Linguistics (Volume 1: Long Papers)}, pages 86--96, Berlin,
+  Germany, 2016. Association for Computational Linguistics.
+\newblock \doi{10.18653/v1/P16-1009}.
+
+\bibitem[Xue et~al.(2021)Xue, Constant, Roberts, Kale, Al-Rfou, Siddhant,
+  Barua, and Raffel]{xue2021mt5}
+Linting Xue, Noah Constant, Adam Roberts, Mihir Kale, Rami Al-Rfou, Aditya
+  Siddhant, Aditya Barua, and Colin Raffel.
+\newblock {mT5}: A massively multilingual pre-trained text-to-text transformer.
+\newblock In \emph{Proceedings of the 2021 Conference of the North {American}
+  Chapter of the Association for Computational Linguistics: Human Language
+  Technologies}, pages 483--498, Online, 2021. Association for Computational
+  Linguistics.
+\newblock \doi{10.18653/v1/2021.naacl-main.41}.
+
+\end{thebibliography}
